@@ -1,0 +1,21 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Dependencies and generated files
+node_modules/
+.next/
+out/
+coverage/
+.vercel/
+*.tsbuildinfo
+*.log
+# Local/private records and data exports
+.private/
+backups/
+*.dump
+*.sql.gz
+# Editor and OS files
+.DS_Store
